@@ -8,6 +8,13 @@ If you wish to specify the exact time, you use *Channel Name*=*value*@*timestamp
 
 Timestamps are written as Unix epoch time.
 
+For example...
+
+`City\Shellharbour\Temp=25` \
+`City\Wollongong\Temp=26`
+
+will record two data points (the temperature for Shellharbour at 25, and Wollongong at 26) with the current timestamp.
+
 ## Creating New Channels During a Write
 
 You can also create new channels inline if required.
